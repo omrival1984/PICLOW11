@@ -1,0 +1,10 @@
+PicLow GitHub import steps
+
+1) Create a new empty GitHub repo named PicLow.
+2) Download these files:
+   - piclow_backend.zip
+   - piclow_web.zip
+   - piclow_mobile.zip
+   - piclow_extension_docs_design.zip
+3) Extract all 4 zip files into one local folder.
+4) Upload the combined folder to your GitHub repo, or run git push from that folder.
